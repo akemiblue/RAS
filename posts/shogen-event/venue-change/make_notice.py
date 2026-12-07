@@ -19,6 +19,7 @@ RED, GREEN, CREAM = (214, 40, 40), (140, 205, 90), (255, 248, 230)
 NEW_VENUE = "大郷町中央公民館"
 NEW_VENUE_SUB = "「道の駅おおさと」の隣です"
 PARKING = "駐車場は「道の駅おおさと」の駐車場をご利用ください"
+ADDRESS = "〒981-3521 宮城県黒川郡大郷町中村字北浦51-6"
 
 
 def font(size):
@@ -42,10 +43,11 @@ def make_flyer():
     remove_phone(flyer)
     d = ImageDraw.Draw(flyer)
     # 会場欄（会館名・住所・駐車場）を書き換える
-    d.rectangle((240, 1395, 885, 1535), fill=WHITE)
-    text(d, (248, 1398), NEW_VENUE, 62, INK)
-    text(d, (250, 1474), NEW_VENUE_SUB + "（会場が変更になりました）", 24, RED, bold=False)
-    text(d, (250, 1506), PARKING, 22, INK, bold=False)
+    d.rectangle((240, 1395, 885, 1542), fill=WHITE)
+    text(d, (248, 1396), NEW_VENUE, 60, INK)
+    text(d, (250, 1464), ADDRESS, 22, INK, bold=False)
+    text(d, (250, 1491), NEW_VENUE_SUB + "（会場が変更になりました）", 22, RED, bold=False)
+    text(d, (250, 1518), PARKING, 20, INK, bold=False)
     # 右上に「会場変更」の赤い帯
     band = Image.new("RGBA", (620, 110), RED + (255,))
     bd = ImageDraw.Draw(band)
@@ -85,18 +87,19 @@ def make_notice(flyer_new):
     d.rounded_rectangle((100, 540, 250, 600), 30, fill=RED)
     text(d, (175, 570), "新会場", 34, WHITE, anchor="mm")
     text(d, (275, 535), NEW_VENUE, 76, RED)
-    text(d, (280, 630), NEW_VENUE_SUB, 38, INK, bold=False)
+    text(d, (280, 625), NEW_VENUE_SUB, 36, INK, bold=False)
+    text(d, (280, 672), ADDRESS, 28, GRAY, bold=False)
 
-    d.line((110, 700, 970, 700), fill=(225, 225, 225), width=2)
+    d.line((110, 722, 970, 722), fill=(225, 225, 225), width=2)
     rows = [("日時", "12月17日（木）19:00〜20:30（開場18:30）"),
             ("駐車場", "「道の駅おおさと」の駐車場")]
-    y = 730
+    y = 745
     for label, value in rows:
         d.rounded_rectangle((100, y, 250, y + 56), 28, fill=GREEN)
         text(d, (175, y + 28), label, 30, WHITE, anchor="mm")
         text(d, (275, y + 8), value, 36, INK, bold=False)
         y += 90
-    text(d, (W // 2, 915), "※日時・料金・内容に変更はありません", 30, GRAY, bold=False, anchor="mm")
+    text(d, (W // 2, 922), "※日時・料金・内容に変更はありません", 30, GRAY, bold=False, anchor="mm")
 
     text(d, (W // 2, 1030), "お申込みは プロフィールのリンクから（締切 12/16）", 36, INK, anchor="mm")
 
