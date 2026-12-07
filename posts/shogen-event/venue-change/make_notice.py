@@ -98,8 +98,7 @@ def make_notice(flyer_new):
         y += 90
     text(d, (W // 2, 915), "※日時・料金・内容に変更はありません", 30, GRAY, bold=False, anchor="mm")
 
-    text(d, (W // 2, 1010), "お申込み済みの方は、そのまま新会場へお越しください", 36, INK, anchor="mm")
-    text(d, (W // 2, 1070), "これからの方は プロフィールのリンクから（締切 12/16）", 32, INK, bold=False, anchor="mm")
+    text(d, (W // 2, 1030), "お申込みは プロフィールのリンクから（締切 12/16）", 36, INK, anchor="mm")
 
     d.rectangle((0, H - 90, W, H), fill=(255, 255, 255))
     text(d, (W // 2, H - 45), "主催：はんずあっぷ　ご迷惑をおかけし申し訳ありません", 30, INK, bold=False, anchor="mm")
