@@ -14,7 +14,7 @@
 ⭕ 新会場：大郷町中央公民館
 （「道の駅おおさと」の隣です）
 〒981-3521 宮城県黒川郡大郷町中村馬場沢20-20
-🗺 地図：https://maps.app.goo.gl/JMma7o8YTfunhSfr6
+🗺 地図：https://maps.app.goo.gl/B7hApJfgqokptLNZ6
 
 🚗 駐車場は「道の駅おおさと」の駐車場をご利用ください。
 
@@ -45,7 +45,7 @@
 ■ 新しい会場
 大郷町中央公民館（「道の駅おおさと」の隣）
 〒981-3521 宮城県黒川郡大郷町中村馬場沢20-20
-地図：https://maps.app.goo.gl/JMma7o8YTfunhSfr6
+地図：https://maps.app.goo.gl/B7hApJfgqokptLNZ6
 
 ■ 駐車場
 「道の駅おおさと」の駐車場をご利用ください。
