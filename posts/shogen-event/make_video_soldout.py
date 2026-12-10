@@ -16,7 +16,7 @@ OUT = HERE / "shogen_soldout_1217.mp4"
 YELLOW = (255, 220, 80)
 
 # いただいた SOLD OUT 版チラシ（電話番号は隠し済み）
-SOLDOUT = Image.open(HERE / "venue-change/soldout_user.png").convert("RGB")
+SOLDOUT = Image.open(HERE / "venue-change/soldout_user_v3.png").convert("RGB")
 SOLDOUT_FIT = SOLDOUT.resize((int(W * 0.86), int(W * 0.86 * SOLDOUT.height / SOLDOUT.width)),
                              Image.LANCZOS)
 
@@ -40,8 +40,8 @@ def scene_flyer(t, dur=8):
     z = 1 + 1.1 * k
     fw, fh = int(SOLDOUT_FIT.width * z), int(SOLDOUT_FIT.height * z)
     fl = SOLDOUT_FIT.resize((fw, fh), Image.BILINEAR)
-    # ズームの焦点: 会場欄（横 33%・縦 74% あたり）
-    fx = (W - fw) / 2 + k * (fw * (0.5 - 0.33))
+    # ズームの焦点: 会場欄（横 38%・縦 74% あたり）
+    fx = (W - fw) / 2 + k * (fw * (0.5 - 0.38))
     fy = (H - fh) / 2 + 40 * (1 - fade(t, 0, 0.8)) + k * (fh * (0.5 - 0.74))
     card = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     shadow = rounded_panel((fw, fh), (0, 0, 0, 120), 8).filter(ImageFilter.GaussianBlur(20))
