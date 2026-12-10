@@ -84,7 +84,7 @@ def scene_venue(t, dur=8):
     d.text((W // 2, 790), "大郷町中央公民館", font=font(92), fill=RED + (ra,), anchor="mm",
            stroke_width=3, stroke_fill=RED + (ra,))
     d.text((W // 2, 885), "「道の駅おおさと」の隣", font=font(48), fill=INK + (ra,), anchor="mm")
-    d.text((W // 2, 950), "宮城県黒川郡大郷町中村字北浦51-6", font=font(36),
+    d.text((W // 2, 950), "宮城県黒川郡大郷町中村馬場沢20-20", font=font(36),
            fill=(90, 90, 90, ra), anchor="mm")
 
     rows = [("駐車場", "「道の駅おおさと」の駐車場"),
