@@ -48,4 +48,4 @@ Instagramの投稿ではQRコードもリンクも押せないので、5枚目�
 | 上（A） | 体験セッション・ご予約はこちら | リンク：https://ras-touhoku-saishin.netlify.app |
 | 下左（B） | RAS®とは | リンク：ホームページのRAS®の説明ページ |
 | 下中（C） | メニュー・料金 | リンク：ホームページのメニューのページ |
-| 下右（D） | お問い合わせ | テキスト：「お問い合わせ」 |
+| 下右（D） | Instagram | リンク：InstagramのプロフィールURL（https://www.instagram.com/アカウント名/） |
