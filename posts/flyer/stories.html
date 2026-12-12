@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>RAS 体験セッション Stories</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  /* Three 1080x1920 (9:16) story frames, built from the same copy as flyer.html.
+     The top 250px and bottom 250px are left free of key content: Instagram puts
+     the profile bar and the reply box there. */
+  :root {
+    --bg: #fbf8f1;
+    --gold: #a9834a;
+    --gold-soft: #d9c39c;
+    --ink: #4f4031;
+    --blush: #f5e3dc;
+    --blush-deep: #e9c6b9;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #ddd; font-family: 'Shippori Mincho', 'IPAPMincho', serif; color: var(--ink); }
+  .en { font-family: 'Cormorant Garamond', 'Liberation Serif', serif; font-variant-numeric: lining-nums; }
+  sup { font-size: .45em; }
+
+  .slide { width: 1080px; height: 1920px; position: relative; overflow: hidden; background: var(--bg); margin-bottom: 20px; }
+  .dots { position: absolute; left: 0; right: 0; bottom: 290px; display: flex; justify-content: center; gap: 18px; }
+  .dots i { width: 14px; height: 14px; border-radius: 50%; background: var(--gold-soft); }
+  .dots i.on { background: var(--gold); }
+  .tag { display: inline-block; padding: 14px 40px; border-radius: 99px; background: var(--gold); color: #fff;
+    font-size: 34px; letter-spacing: .14em; font-weight: 600; }
+  .head { display: flex; align-items: center; gap: 26px; margin: 0 80px; }
+  .head h2 { font-size: 52px; font-weight: 600; letter-spacing: .1em; white-space: nowrap; }
+  .head::before, .head::after { content: ''; flex: 1; height: 1.5px; background: var(--gold-soft); }
+  .star { color: var(--gold); font-size: 34px; }
+
+  /* 1 — hook */
+  .s1 img { position: absolute; left: 0; top: 0; width: 100%; height: 1040px; object-fit: cover; object-position: 50% 80%; }
+  .s1::after { content: ''; position: absolute; left: 0; right: 0; top: 760px; height: 280px;
+    background: linear-gradient(180deg, rgba(251,248,241,0), var(--bg)); }
+  .s1 .text { position: absolute; left: 60px; right: 60px; top: 860px; z-index: 1; text-align: center; }
+  .s1 h1 { margin-top: 44px; font-size: 64px; line-height: 1.55; font-weight: 600; letter-spacing: .05em; }
+  .s1 h1 .q { color: var(--gold); }
+  .s1 .lead { margin-top: 34px; font-size: 34px; line-height: 1.8; }
+  .s1 .next { margin-top: 40px; font-size: 30px; color: var(--gold); letter-spacing: .12em; }
+
+  /* 2 — checklist */
+  .s2 .head { margin-top: 360px; }
+  .checks { margin: 70px 80px 0; background: #fff; border: 1.5px solid var(--gold-soft); border-radius: 28px; padding: 40px 50px; }
+  .checks li { list-style: none; font-size: 31px; line-height: 1.5; padding: 26px 0 26px 66px; position: relative; white-space: nowrap; }
+  .checks li + li { border-top: 1px dashed #eadfca; }
+  .checks li::before { content: '✓'; position: absolute; left: 0; top: 30px; width: 44px; height: 44px;
+    border: 2px solid var(--gold); border-radius: 8px; color: var(--gold); font-size: 30px; line-height: 42px; text-align: center; }
+  .s2 .answer { margin: 70px 80px 0; text-align: center; font-size: 34px; line-height: 1.9; }
+  .s2 .answer b { display: block; font-size: 42px; color: var(--gold); font-weight: 600; margin-bottom: 20px; letter-spacing: .04em; }
+
+  /* 3 — offer + link sticker */
+  .s3 .head { margin-top: 380px; }
+  .s3 .about { margin: 50px 90px 0; text-align: center; font-size: 32px; line-height: 1.9; }
+  .offer { margin: 56px 80px 0; background: var(--blush); border-radius: 32px; padding: 60px 60px 54px; text-align: center; }
+  .offer .for { font-size: 32px; letter-spacing: .1em; }
+  .offer .what { margin-top: 18px; font-size: 52px; font-weight: 600; letter-spacing: .1em; }
+  .offer .yen { color: #b3563f; margin-top: 10px; line-height: 1; }
+  .offer .yen .n { font-size: 170px; font-weight: 600; }
+  .offer .yen .u { font-size: 56px; font-weight: 600; margin-left: 6px; }
+  .offer .note { margin-top: 30px; font-size: 28px; line-height: 1.7; }
+  .sticker { margin: 60px auto 0; width: 640px; height: 150px; border: 3px dashed var(--gold-soft); border-radius: 30px;
+    display: flex; align-items: center; justify-content: center; font-size: 30px; color: var(--gold); letter-spacing: .08em; }
+  .s3 .place { margin-top: 36px; text-align: center; font-size: 28px; letter-spacing: .08em; }
+</style>
+</head>
+<body>
+
+<section class="slide s1">
+  <img src="assets/session_a.jpg" alt="">
+  <div class="text">
+    <span class="tag">体験セッションのご案内</span>
+    <h1><span class="q">「何をしても、良くならない」</span><br>その理由は、<br>身体が知っています。</h1>
+    <p class="lead">がんばっているのに、なぜか前に進めない。<br>その“ブレーキ”の正体を、身体の声から<br>見つけて、やさしく解放します。</p>
+    <p class="next">タップして次へ ▶</p>
+  </div>
+  <div class="dots"><i class="on"></i><i></i><i></i></div>
+</section>
+
+<section class="slide s2">
+  <div class="head"><span class="star">✦</span><h2>こんなことはありませんか？</h2><span class="star">✦</span></div>
+  <ul class="checks">
+    <li>やりたいことはあるのに、行動にブレーキがかかる</li>
+    <li>子育てや夫婦のことで、心が休まらない</li>
+    <li>決めきれずに、同じところで迷い続けている</li>
+    <li>前向きになろうとしすぎて、疲れている</li>
+    <li>家族やお金、将来の不安が頭から離れない</li>
+    <li>人と比べて、自信をなくしてしまう</li>
+  </ul>
+  <p class="answer"><b>それは、あなたの努力不足ではありません。</b>心の奥にある“個性に沿わない思い込み”が、<br>ブレーキになっているのかもしれません。</p>
+  <div class="dots"><i></i><i class="on"></i><i></i></div>
+</section>
+
+<section class="slide s3">
+  <div class="head"><span class="star">✦</span><h2>まずは体験してみませんか？</h2><span class="star">✦</span></div>
+  <p class="about">筋肉反射で身体の声を聞き、“根っこの原因”を<br>見つけて、眼球筋運動でやさしく解放します。</p>
+  <div class="offer">
+    <div class="for">初回・ご紹介・LINE登録特典</div>
+    <div class="what">体験セッション 60分</div>
+    <div class="yen"><span class="n en">1,000</span><span class="u">円</span></div>
+    <p class="note">出張セッションも可能です（宮城県内・近隣エリア）</p>
+  </div>
+  <div class="sticker">ここにリンクスタンプを置きます</div>
+  <p class="place">宮城県黒川郡大郷町　RAS<sup>®</sup>×東北　及川 明美</p>
+  <div class="dots"><i></i><i></i><i class="on"></i></div>
+</section>
+
+</body>
+</html>
