@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>RAS LINE リッチメニュー</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  /* LINE rich menu, large size 2500x1686, laid out for the
+     "1 on top + 3 below" template: top area 2500x843, bottom areas 833/834/833 x 843. */
+  :root {
+    --bg: #fbf8f1;
+    --gold: #a9834a;
+    --gold-soft: #d9c39c;
+    --ink: #4f4031;
+    --blush: #f5e3dc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #ddd; font-family: 'Shippori Mincho', 'IPAPMincho', serif; color: var(--ink); }
+  .en { font-family: 'Cormorant Garamond', 'Liberation Serif', serif; font-variant-numeric: lining-nums; }
+  sup { font-size: .45em; }
+
+  .slide { width: 2500px; height: 1686px; position: relative; overflow: hidden; background: var(--bg); }
+
+  /* top: booking */
+  .top { position: absolute; left: 0; top: 0; width: 2500px; height: 843px; overflow: hidden; }
+  .top img { position: absolute; right: 0; top: 0; width: 1500px; height: 100%; object-fit: cover; object-position: 50% 75%; }
+  .top::after { content: ''; position: absolute; inset: 0;
+    background: linear-gradient(90deg, var(--bg) 40%, rgba(251,248,241,.9) 50%, rgba(251,248,241,0) 70%); }
+  .top .text { position: absolute; left: 130px; top: 110px; z-index: 1; }
+  .tag { display: inline-block; padding: 22px 60px; border-radius: 99px; background: var(--gold); color: #fff;
+    font-size: 54px; letter-spacing: .14em; font-weight: 600; }
+  .top .what { margin-top: 50px; font-size: 92px; font-weight: 600; letter-spacing: .08em; }
+  .top .for { margin-top: 10px; font-size: 52px; letter-spacing: .08em; }
+  .top .yen { margin-top: 10px; color: #b3563f; line-height: 1; }
+  .top .yen .n { font-size: 230px; font-weight: 600; }
+  .top .yen .u { font-size: 84px; font-weight: 600; margin-left: 10px; }
+  .btn { position: absolute; right: 130px; bottom: 100px; z-index: 1; padding: 40px 110px; border-radius: 99px;
+    background: var(--gold); color: #fff; font-size: 80px; font-weight: 600; letter-spacing: .12em;
+    box-shadow: 0 10px 30px rgba(120,80,40,.25); }
+
+  /* bottom: three buttons */
+  .row { position: absolute; left: 0; top: 843px; width: 2500px; height: 843px; display: flex; background: var(--blush); }
+  .cell { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
+  .cell:nth-child(1), .cell:nth-child(3) { width: 833px; }
+  .cell:nth-child(2) { width: 834px; }
+  .cell + .cell::before { content: ''; position: absolute; left: 0; top: 140px; bottom: 140px; width: 4px; background: rgba(169,131,74,.35); }
+  .icon { width: 230px; height: 230px; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; }
+  .icon svg { width: 120px; height: 120px; stroke: var(--gold); fill: none; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; }
+  .cell .label { margin-top: 56px; font-size: 92px; font-weight: 600; letter-spacing: .1em; }
+  .cell .sub { margin-top: 18px; font-size: 48px; color: var(--gold); letter-spacing: .06em; }
+  .top-line { position: absolute; left: 0; right: 0; top: 843px; height: 6px; background: var(--gold); opacity: .55; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="top">
+    <img src="assets/session_a.jpg" alt="">
+    <div class="text">
+      <span class="tag">初回・ご紹介・LINE登録特典</span>
+      <div class="what">体験セッション 60分</div>
+      <div class="yen"><span class="n en">1,000</span><span class="u">円</span></div>
+    </div>
+    <span class="btn">ご予約はこちら ▶</span>
+  </div>
+  <div class="top-line"></div>
+
+  <div class="row">
+    <div class="cell">
+      <div class="icon"><svg viewBox="0 0 64 64"><path d="M32 56C14 46 10 30 14 14c14 0 26 6 32 18"/><path d="M32 56c4-14 12-24 24-28"/><path d="M14 14c8 12 14 26 18 42"/></svg></div>
+      <div class="label">RAS<sup>®</sup>とは</div>
+      <div class="sub">身体の声を聞くセッション</div>
+    </div>
+    <div class="cell">
+      <div class="icon"><svg viewBox="0 0 64 64"><rect x="14" y="8" width="36" height="48" rx="4"/><path d="M22 22h20M22 32h20M22 42h12"/></svg></div>
+      <div class="label">メニュー・料金</div>
+      <div class="sub">セッションのご案内</div>
+    </div>
+    <div class="cell">
+      <div class="icon"><svg viewBox="0 0 64 64"><path d="M10 14h44v30H30l-12 10v-10h-8z"/><path d="M22 27h20M22 35h12"/></svg></div>
+      <div class="label">お問い合わせ</div>
+      <div class="sub">お気軽にどうぞ</div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
