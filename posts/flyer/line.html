@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>RAS 体験セッション LINE</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;600;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  /* One 1040x1040 square: the size of a LINE Official Account rich message,
+     and it also reads well when sent as an ordinary photo in a chat. */
+  :root {
+    --bg: #fbf8f1;
+    --gold: #a9834a;
+    --gold-soft: #d9c39c;
+    --ink: #4f4031;
+    --blush: #f5e3dc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #ddd; font-family: 'Shippori Mincho', 'IPAPMincho', serif; color: var(--ink); }
+  .en { font-family: 'Cormorant Garamond', 'Liberation Serif', serif; font-variant-numeric: lining-nums; }
+  sup { font-size: .45em; }
+
+  .slide { width: 1040px; height: 1040px; position: relative; overflow: hidden; background: var(--bg); }
+  .slide > img { position: absolute; left: 0; top: 0; width: 100%; height: 470px; object-fit: cover; object-position: 50% 78%; }
+  .slide::after { content: ''; position: absolute; left: 0; right: 0; top: 260px; height: 210px;
+    background: linear-gradient(180deg, rgba(251,248,241,0), var(--bg)); }
+  .tag { position: absolute; left: 50px; top: 46px; z-index: 1; padding: 12px 32px; border-radius: 99px;
+    background: var(--gold); color: #fff; font-size: 28px; letter-spacing: .14em; font-weight: 600; }
+  .text { position: absolute; left: 40px; right: 40px; top: 415px; z-index: 1; text-align: center; }
+  h1 { font-size: 52px; line-height: 1.5; font-weight: 600; letter-spacing: .05em; }
+  h1 .q { color: var(--gold); }
+  .offer { margin: 34px 60px 0; background: var(--blush); border-radius: 26px; padding: 26px 30px 24px;
+    display: flex; align-items: center; justify-content: center; gap: 36px; }
+  .offer .l { text-align: left; }
+  .offer .for { font-size: 26px; letter-spacing: .08em; }
+  .offer .what { margin-top: 8px; font-size: 40px; font-weight: 600; letter-spacing: .08em; }
+  .offer .yen { color: #b3563f; line-height: 1; }
+  .offer .yen .n { font-size: 112px; font-weight: 600; }
+  .offer .yen .u { font-size: 40px; font-weight: 600; margin-left: 4px; }
+  .btn { display: inline-block; margin-top: 30px; padding: 22px 80px; border-radius: 99px; background: var(--gold); color: #fff;
+    font-size: 36px; font-weight: 600; letter-spacing: .12em; }
+  .brand { position: absolute; left: 0; right: 0; bottom: 34px; text-align: center; font-size: 24px; color: var(--gold); letter-spacing: .08em; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <img src="assets/session_a.jpg" alt="">
+  <span class="tag">体験セッションのご案内</span>
+  <div class="text">
+    <h1><span class="q">「何をしても、良くならない」</span><br>その理由は、身体が知っています。</h1>
+    <div class="offer">
+      <div class="l">
+        <div class="for">初回・ご紹介・LINE登録特典</div>
+        <div class="what">体験セッション 60分</div>
+      </div>
+      <div class="yen"><span class="n en">1,000</span><span class="u">円</span></div>
+    </div>
+    <span class="btn">ご予約はこちら ▶</span>
+  </div>
+  <div class="brand"><span class="en">RAS<sup>®</sup> Release &amp; Awakening System</span>　｜　宮城県黒川郡大郷町　及川 明美</div>
+</section>
+
+</body>
+</html>

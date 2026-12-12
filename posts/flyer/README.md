@@ -27,3 +27,11 @@ Instagramの投稿ではQRコードもリンクも押せないので、5枚目�
 
 上下250pxずつ（名前のバーと返信欄が重なる場所）には大事な文字を置いていません。
 3枚目の点線の枠に、Instagramの「リンク」スタンプ（https://ras-touhoku-saishin.netlify.app）を重ねて置いてください。
+
+## LINE用（1040 x 1040・正方形1枚）
+
+- `line/line_1040.png` … LINE公式アカウントの「リッチメッセージ」の大きさ。普通のトークに写真として送っても使えます
+- `line.html` … 元データ。書き出しは `NODE_PATH=$(npm root -g) node render_instagram.js line.html line 1040 1040`
+  （書き出すと `line/slide_1.png` になるので、`line_1040.png` に名前を変えてください）
+
+リッチメッセージにする場合は、画像全体のタップ先を https://ras-touhoku-saishin.netlify.app にします。
