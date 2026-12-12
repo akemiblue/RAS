@@ -8,5 +8,5 @@
 構成はCOMPASSのチラシと同じ流れです：
 悩みのチェック → RAS®でできること3つ → プロフィール → 体験価格 → QRで予約。
 
-QRコードはパンフレットのものと同じ予約ページ
-（https://ornate-cactus-1e52b8.netlify.app/）につながります。読み取りも確認済みです。
+QRコードは予約ページ
+（https://ras-touhoku-saishin.netlify.app/）につながります。読み取りも確認済みです。
